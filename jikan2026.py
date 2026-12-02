@@ -14,7 +14,7 @@ anime_list = data["data"]   # a list of 25 anime (each one is a dictionary)
 # greater than 9.0. Then print how many there were.
 # ------------------------------------------------------------
 
-count = 0
+""" count = 0
 
 for anime in anime_list:
     score = anime.get("score")
@@ -22,7 +22,7 @@ for anime in anime_list:
     if score > 9.0:
         print (anime["title"],score)
         count +=1
-print(f"Number of anime: {count}" )
+print(f"Number of anime: {count}" ) """
 
 
 # ------------------------------------------------------------
@@ -31,7 +31,7 @@ print(f"Number of anime: {count}" )
 # in the list. Round the answer to 2 decimal places.
 # ------------------------------------------------------------
 
-total = 0
+""" total = 0
 count = 0
 
 for anime in anime_list:
@@ -42,7 +42,7 @@ for anime in anime_list:
         count+= 1
 
 average = total / count
-print(round(average, 2))
+print(round(average, 2)) """
 
 
 
@@ -54,7 +54,17 @@ print(round(average, 2))
 # anime have a number?
 # ------------------------------------------------------------
 
+max_e = 0 
+longest = ""
 
+for anime in anime_list:
+    episodes = anime.get("episodes")
+
+    if episodes is not None:
+        if episodes > max_e:
+            max_e = episodes
+            longest = anime["title"]
+print (longest, max_e)
 
 
 # ------------------------------------------------------------
