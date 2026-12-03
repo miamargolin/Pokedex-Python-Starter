@@ -54,7 +54,7 @@ print(round(average, 2)) """
 # anime have a number?
 # ------------------------------------------------------------
 
-max_e = 0 
+""" max_e = 0 
 longest = ""
 
 for anime in anime_list:
@@ -64,8 +64,8 @@ for anime in anime_list:
         if episodes > max_e:
             max_e = episodes
             longest = anime["title"]
-print (longest, max_e)
-
+print (longest, max_e) """
+ 
 
 # ------------------------------------------------------------
 # Q4. Nested lists
@@ -74,6 +74,11 @@ print (longest, max_e)
 # Print the title of every anime that has the genre "Comedy".
 # ------------------------------------------------------------
 
+for anime in anime_list:
+    for genre in anime.get("genres", []):
+        if genre.get("name") == "Comedy":
+            print(anime["title"])
+            break 
 
 
 
